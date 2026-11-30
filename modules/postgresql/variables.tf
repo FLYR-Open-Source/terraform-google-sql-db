@@ -99,7 +99,7 @@ variable "user_password_wo" {
 
 variable "user_password_wo_version" {
   description = "The write only password version for the default user. If not set, a random one will be generated and available in the generated_user_password output variable."
-  type        = number
+  type        = string
   default     = null
 }
 
@@ -125,7 +125,7 @@ variable "root_password_wo" {
 
 variable "root_password_wo_version" {
   description = "Initial write only root password version during creation"
-  type        = number
+  type        = string
   default     = null
 }
 
